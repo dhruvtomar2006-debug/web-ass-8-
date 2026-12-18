@@ -1,3 +1,22 @@
+# Assignment-8: AI-Powered Blood Bank & Donor Triage System
+
+**Author:** Dhruv Tomar  
+**GitHub Repository:** https://github.com/dhruvtomar2006-debug/web-ass-8-  
+**Base Open-Source Project:** https://github.com/dhruvtomar2006-debug/BLOOD_BANK (MIT License)  
+
+## Startup Inspiration & Problem Statement
+Inspired by recent AI-enabled healthtech & blood-supply logistics startups (such as **Bagmo** and **e-RaktKosh** digital blood bank initiatives), this project solves fragmented blood inventory tracking, manual donor eligibility checks, and slow emergency blood-group compatibility matching.
+
+## Meaningful AI Implementation
+- **AI Blood Bank & Triage Assistant (`/api/ai/assist`)**: Powered by **Google Gemini 2.5 Flash**, grounded in real-time MongoDB `BloodStock` and `BloodRequest` data.
+- Provides instant natural-language answers on low-stock alerts, ABO/Rh compatibility fallbacks, emergency request triage, and donor eligibility rules, with an automatic offline fallback if the API key is unavailable.
+
+## Future Scope
+- Automated SMS/WhatsApp alerts to eligible nearby donors when stock drops below threshold.
+- Predictive demand forecasting using historical hospital request trends.
+
+---
+
 # Blood Bank Donor & Request Management System (PS9)
 
 A full-stack MERN application for managing blood bank donor records, tracking stock inventory across all 8 blood groups, and handling patient blood requests with automated donor eligibility rules and atomic stock fulfillment.

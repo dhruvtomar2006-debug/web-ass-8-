@@ -12,6 +12,7 @@ const stockRoutes = require("./routes/stockRoutes");
 const requestRoutes = require("./routes/requestRoutes");
 const dashboardRoutes = require("./routes/dashboardRoutes");
 const settingRoutes = require("./routes/settingRoutes");
+const aiRoutes = require("./routes/aiRoutes");
 
 const app = express();
 
@@ -32,6 +33,7 @@ app.use("/api/stock", stockRoutes);
 app.use("/api/requests", requestRoutes);
 app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/settings", settingRoutes);
+app.use("/api/ai", aiRoutes);
 
 app.use((req, res) => {
     res.status(404).json({ message: "Route not found" });

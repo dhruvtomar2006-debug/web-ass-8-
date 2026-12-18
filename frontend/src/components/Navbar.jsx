@@ -55,6 +55,7 @@ const Navbar = ({ user, onLogout }) => {
                 {user.role == 'admin' ? 'Admin' : user.bloodGroup}
               </span>
             </div>
+            <NavLink to='/ai-assistant' className='nav-link'>AI Assistant</NavLink>
             <button onClick={handleLogout} className='btn-logout'>Logout</button>
           </div>
         )}

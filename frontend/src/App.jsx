@@ -17,6 +17,7 @@ import AdminDonorDetails from './pages/AdminDonorDetails'
 import AdminNewDonation from './pages/AdminNewDonation'
 import AdminStock from './pages/AdminStock'
 import AdminRequests from './pages/AdminRequests'
+import AiAssistant from './pages/AiAssistant'
 import NotFound from './pages/NotFound'
 
 const App = () => {
